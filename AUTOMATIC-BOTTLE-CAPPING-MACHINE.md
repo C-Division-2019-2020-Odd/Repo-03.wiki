@@ -3,3 +3,22 @@ Capping machines are used in packaging industries ,used for capping beverage bot
 ## BLOCK DIAGRAM
 
 https://nevonprojects.com/wp-content/uploads/2018/08/Automatic-Bottle-Filling-Capping-Machine-Using-PLC.jpg
+
+|PARTS USED|SCIENCE/TECHNIQUE|
+|--|--|
+|Piston|
+|Pneumatic fittings|
+|Brackets|
+|Supporting frames|
+|AB PLC|
+|Pneumatic Actuators|
+|Pneumatic valves|
+|Mounts|
+|Conveyer|
+|Pneumatic Pipes|
+|DC Motors|
+|Joints|
+|Ladder Logic|
+
+Link to video:
+https://youtu.be/JdXzMI1PXcs
