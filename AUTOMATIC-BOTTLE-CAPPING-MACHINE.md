@@ -7,8 +7,9 @@ The terms semi-automatic and automatic can often mean different things to differ
 Automatic cappers can be manufactured in many different ways,with the type of closure being used the main factor in building the machine.From spindle cappers to chuck capping machines to bar top corkers and more,one major factor turns a bottle capper from semi-automatic to automatic-the cap delivery system.The key to capping bottles without continuous human assistance is making the caps or closures available to the bottles as they enter the capping area. Of course,power conveyors to move the containers and the tightening or closing device also play a factor, but without delivering caps to the containers absent human assistance no capping machine could truly be automatic. 
 
 ## BLOCK DIAGRAM
+![](https://nevonprojects.com/wp-content/uploads/2018/08/Automatic-Bottle-Filling-Capping-Machine-Using-PLC.jpg)
 
-https://nevonprojects.com/wp-content/uploads/2018/08/Automatic-Bottle-Filling-Capping-Machine-Using-PLC.jpg
+
 
 |PARTS USED|SCIENCE/TECHNIQUE|
 |--|--|
@@ -246,3 +247,5 @@ void loop()
 3.http://www.mediafire.com/file/su185v6wuari7ab/Bottle_filling_Machine_code.txt/file#!
 
 4.Link to Image: https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.fillingmachinesindia.com%2Fcap-placing-capping-chute.jpg&imgrefurl=http%3A%2F%2Fwww.fillingmachinesindia.com%2Fcapping-machine-automatic.html&docid=LEYfm7Y1CMiMIM&tbnid=8w5GfJTQV7l3GM%3A&vet=12ahUKEwiSt8u23aDkAhXK7HMBHfe5CF04ZBAzKEAwQHoECAEQYw..i&w=300&h=225&bih=657&biw=1366&q=bottle%20capping%20machine%20&ved=2ahUKEwiSt8u23aDkAhXK7HMBHfe5CF04ZBAzKEAwQHoECAEQYw&iact=mrc&uact=8
+
+5.Link to Block Diagram:https://nevonprojects.com/wp-content/uploads/2018/08/Automatic-Bottle-Filling-Capping-Machine-Using-PLC.jpg
