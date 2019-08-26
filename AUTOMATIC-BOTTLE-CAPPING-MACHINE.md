@@ -29,10 +29,216 @@ https://nevonprojects.com/wp-content/uploads/2018/08/Automatic-Bottle-Filling-Ca
 Link to video:
 https://youtu.be/JdXzMI1PXcs
 
+### IMAGE
+
 https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.fillingmachinesindia.com%2Fcap-placing-capping-chute.jpg&imgrefurl=http%3A%2F%2Fwww.fillingmachinesindia.com%2Fcapping-machine-automatic.html&docid=LEYfm7Y1CMiMIM&tbnid=8w5GfJTQV7l3GM%3A&vet=12ahUKEwiSt8u23aDkAhXK7HMBHfe5CF04ZBAzKEAwQHoECAEQYw..i&w=300&h=225&bih=657&biw=1366&q=bottle%20capping%20machine%20&ved=2ahUKEwiSt8u23aDkAhXK7HMBHfe5CF04ZBAzKEAwQHoECAEQYw&iact=mrc&uact=8
 
-http://www.mediafire.com/file/su185v6wuari7ab/Bottle_filling_Machine_code.txt/file#!
+### CODE FOR BOTTLE CAPPING MACHINE
+
+// Automatic bottle filling machine code by 
+//Engr. Usman Ahmad
+//Easy HomeMade Projects
+#include <Wire.h> 
+#include <LiquidCrystal_I2C.h>
+// Set the LCD address to 0x27 for a 16 chars and 2 line display
+LiquidCrystal_I2C lcd(0x27, 16, 2);
+const int stepPin = 3; 
+const int dirPin = 4;
+int buttonPin;
+int r;
+int buzzer = 10;
+int m = 8; 
+ 
+void setup() 
+{
+  buttonPin = 11;//whatever pin your button is plugged into
+  r = 12; 
+  pinMode(buttonPin, INPUT_PULLUP);
+  pinMode(r, INPUT);
+
+  // initialize the LCD
+  lcd.begin();
+  // Turn on the blacklight and print a message.
+  lcd.backlight();
+  lcd.clear();
+  lcd.setCursor(2,0); // column, row
+  lcd.print("Press Start"); 
+  
+  // Sets the two pins as Outputs
+  pinMode(stepPin,OUTPUT); 
+  pinMode(dirPin,OUTPUT);
+  pinMode(m,OUTPUT);
+
+  
+    while(digitalRead(r) == LOW) 
+  {
+  digitalWrite(dirPin,LOW); // Enables the motor to move in a particular direction
+  // Makes 200 pulses for making one full cycle rotation
+  for(int x = 0; x < 400; x++) 
+    digitalWrite(stepPin,HIGH); 
+    delayMicroseconds(2000); 
+    digitalWrite(stepPin,LOW); 
+    delayMicroseconds(2000);
+
+    
+ if(digitalRead(r) == HIGH)
+ break;
+  
+}
+}
+void loop()
+{
+
+  //check button pressed, if so enter program condition (inside if statement)
+  if(digitalRead(buttonPin) == HIGH) //functions based off of button pulling input pin LOW
+{
+  tone(buzzer, 800);
+  delay(1000);
+  noTone(buzzer); 
+ lcd.clear();
+  lcd.setCursor(0,0); // column, row
+  lcd.print("Start Filling");
+  
+  {
+  
+  delay(500);
+  lcd.setCursor(2,1); // column, row
+  lcd.print("Bottle 1/6");
+  digitalWrite(m,HIGH);
+  delay(1850);
+  digitalWrite(m,LOW);
+  delay(1000); // One second delay
+  tone(buzzer, 1000);
+  delay(200);
+  noTone(buzzer);
+  }
+  {
+     digitalWrite(dirPin,HIGH); // Enables the motor to move in a particular direction
+  // Makes 200 pulses for making one full cycle rotation
+  for(int x = 0; x < 100; x++) {
+    digitalWrite(stepPin,HIGH); 
+    delayMicroseconds(2000); 
+    digitalWrite(stepPin,LOW); 
+    delayMicroseconds(2000); 
+  }
+  delay(500);
+  lcd.setCursor(2,1); // column, row
+  lcd.print("Bottle 2/6");
+  digitalWrite(m,HIGH);
+  delay(1850);
+  digitalWrite(m,LOW);
+  delay(1000); // One second delay
+  tone(buzzer, 1000);
+  delay(200);
+  noTone(buzzer);
+  }
+  {
+     digitalWrite(dirPin,HIGH); // Enables the motor to move in a particular direction
+  // Makes 200 pulses for making one full cycle rotation
+  for(int x = 0; x < 100; x++) {
+    digitalWrite(stepPin,HIGH); 
+    delayMicroseconds(2000); 
+    digitalWrite(stepPin,LOW); 
+    delayMicroseconds(2000); 
+  }
+  delay(500);
+  lcd.setCursor(2,1); // column, row
+  lcd.print("Bottle 3/6");
+  digitalWrite(m,HIGH);
+  delay(1850);
+  digitalWrite(m,LOW);
+  delay(1000); // One second delay
+  tone(buzzer, 1000);
+  delay(200);
+  noTone(buzzer);
+  }
+  {
+     digitalWrite(dirPin,HIGH); // Enables the motor to move in a particular direction
+  // Makes 200 pulses for making one full cycle rotation
+  for(int x = 0; x < 100; x++) {
+    digitalWrite(stepPin,HIGH); 
+    delayMicroseconds(2000); 
+    digitalWrite(stepPin,LOW); 
+    delayMicroseconds(2000); 
+  }
+  delay(500);
+  lcd.setCursor(2,1); // column, row
+  lcd.print("Bottle 4/6");
+  digitalWrite(m,HIGH);
+  delay(1850);
+  digitalWrite(m,LOW);
+  delay(1000); // One second delay
+  tone(buzzer, 1000);
+  delay(200);
+  noTone(buzzer);
+  }
+  {
+     digitalWrite(dirPin,HIGH); // Enables the motor to move in a particular direction
+  // Makes 200 pulses for making one full cycle rotation
+  for(int x = 0; x < 100; x++) {
+    digitalWrite(stepPin,HIGH); 
+    delayMicroseconds(2000); 
+    digitalWrite(stepPin,LOW); 
+    delayMicroseconds(2000); 
+  }
+  delay(500);
+  lcd.setCursor(2,1); // column, row
+  lcd.print("Bottle 5/6");
+  digitalWrite(m,HIGH);
+  delay(1850);
+  digitalWrite(m,LOW);
+  delay(1000); // One second delay
+  tone(buzzer, 1000);
+  delay(200);
+  noTone(buzzer);
+  }
+  {
+     digitalWrite(dirPin,HIGH); // Enables the motor to move in a particular direction
+  // Makes 200 pulses for making one full cycle rotation
+  for(int x = 0; x < 100; x++) {
+    digitalWrite(stepPin,HIGH); 
+    delayMicroseconds(2000); 
+    digitalWrite(stepPin,LOW); 
+    delayMicroseconds(2000); 
+  }
+  delay(500);
+  lcd.setCursor(2,1); // column, row
+  lcd.print("Bottle 6/6");
+  digitalWrite(m,HIGH);
+  delay(1850);
+  digitalWrite(m,LOW);
+  delay(1000); // One second delay
+  }
+  
+   lcd.clear();
+  lcd.setCursor(0,0); // column, row
+  lcd.print("Job Done! Place");
+  lcd.setCursor(2,1); // column, row
+  lcd.print("New Bottles");
+  tone(buzzer, 1500);
+  delay(300);
+  noTone(buzzer);
+  delay(100);
+  tone(buzzer, 1500);
+  delay(300); 
+  noTone(buzzer);
+  delay(100);
+  tone(buzzer, 1500);
+  delay(300);
+  noTone(buzzer);
+  delay(100);
+  tone(buzzer, 1500);
+  delay(300);
+  noTone(buzzer);
+  delay(100);
+  tone(buzzer, 1500);
+  delay(300);
+  noTone(buzzer);
+  delay(100);
+
+}}
 
 ### REFERENCES:
 1.Nevon Projects link: http://nevonprojects.com
-2.https://www.liquidpackagingsolution.com/product/capping-machines-and-sealing-equipment/capping-machines---spindle-cappers/automatic-capping-machine---spindle-capper
+2.https://www.liquidpackagingsolution.com/product/capping-machines-and-sealing-equipment/capping-machines---spindle cappers/automatic-capping-machine---spindle-capper
+3.http://www.mediafire.com/file/su185v6wuari7ab/Bottle_filling_Machine_code.txt/file#!
