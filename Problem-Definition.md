@@ -2,6 +2,6 @@ In order to create a working model,it is very important to understand the needs/
 
 Problem definition for automatic bottle capping machine
 
-| Question | Answer | question type |
+|Question|Answer|question type|
 
-| -- | -- |
+|--|--|
