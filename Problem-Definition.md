@@ -15,4 +15,12 @@ In order to create a working model,it is very important to understand the needs/
 |should the machine sense filled bottles|yes|function|
 |should the machine place cap|yes|function|
 
+### Pair wise comparison chart
+
+|Serial|Portable|Automatic|end process|
+|--|--|--|--|
+|portable|***|0|1|
+|Automatic|1|***|0
+|end process|0|1|***|
+
 The above data is very essential to design a perfect model as required by the client.
