@@ -7,7 +7,6 @@ In order to create a working model,it is very important to understand the needs/
 |QUESTIONS|ANSWERS|QUESTION TYPE|
 |--|--|--|
 |Size of the machine|1ft * 1ft * 1ft|Constraint|
-|machine weight|4-5kg|constraint|
 |Size of the bottle|250ml pet bottles|constraint|
 |base diameter of bottle| 56.5mm |constraint|
 |weight of the cap|17g|constraint|
