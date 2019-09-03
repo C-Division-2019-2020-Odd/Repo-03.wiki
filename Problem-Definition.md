@@ -5,13 +5,15 @@ In order to create a working model,it is very important to understand the needs/
 |QUESTIONS|ANSWERS|QUESTION TYPE|
 |--|--|--|
 |Size of the machine|1ft * 1ft * 1ft|Constraint|
-|machine weight||constraint|
+|machine weight|4-5kg|constraint|
 |Size of the bottle|250ml pet bottles|constraint|
 |base diameter| 56.5mm |constraint|
 |weight of the cap|17g|constraint|
 |height of the cap|154mm|constraint|
 |No of bottles to be capped per minute|3 bottles|constraint|
 |cost of machine|< rs4000|constraint|
+
+### VERSION1.1: The size of the machine should be 1ft * 1ft * 1ft. the machine weight should be around 4-5 kg.size of the bottle should be less than 250mm,base diameter of cap is 56.5mm,weight and height of the machine are 17g and 154mm respectively.3 bottles should be capped per minute.The cost should not exceed 4000rs.
 
 |question|answer|question type|
 |--|--|--|
@@ -20,6 +22,8 @@ In order to create a working model,it is very important to understand the needs/
 |type of body||objective|
 |easy to use|yes|objective| 
 |the machine should be clean|yes|objective|
+
+### version 1.2 : objectives the machine should be protable, the machine should be semi automatic, easy to use the machine , the machine should be clean and safe to use
 
 |question|answer|question type|
 |--|--|--|
@@ -35,9 +39,7 @@ In order to create a working model,it is very important to understand the needs/
 |Automatic|1|***|0
 |end process|0|1|***|
 
-version 1.2 
-objectives
-the machine should be protable, the machine should be semi automatic, easy to use the machine , the machine should be clean and safe to use
+
 
 In order to design a machine ,the size of the machine should be 1ft*1ft*1ft,the size of the bottle should be 500ml petand the size of cap 26mm. 3 number of bottles should be capped per minute and the cost of the machine should not be more than 4000rs.The machine should also be poratble,semi-automatic.It should also indicate the end of the process,sense filled bottles and place cap automatically.
 
