@@ -23,4 +23,6 @@ In order to create a working model,it is very important to understand the needs/
 |Automatic|1|***|0
 |end process|0|1|***|
 
+In order to design a machine ,the size of the machine should be 1ft*1ft*1ft,the size of the bottle should be 500ml petand the size of cap 26mm. 3 number of bottles should be capped per minute and the cost of the machine should not be more than 4000rs.The machine should also be poratble,semi-automatic.It should also indicate the end of the process,sense filled bottles and place cap automatically.
+
 The above data is very essential to design a perfect model as required by the client.
