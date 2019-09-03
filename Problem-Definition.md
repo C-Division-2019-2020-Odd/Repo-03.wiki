@@ -5,6 +5,7 @@ In order to create a working model,it is very important to understand the needs/
 |QUESTIONS|ANSWERS|QUESTION TYPE|
 |--|--|--|
 |Size of the machine|1ft * 1ft * 1ft|Constraint|
+|machine weight||constraint|
 |Size of the bottle|250ml pet bottles|constraint|
 |base diameter| 56.5mm |constraint|
 |weight of the cap|17g|constraint|
@@ -13,6 +14,8 @@ In order to create a working model,it is very important to understand the needs/
 |cost of machine|< rs4000|constraint|
 |Portable/fixed|portable|objective|
 |Automatic/semi-automatic|semi-automatic|objective|
+|type of body||objective|
+|easy to use|yes|objective| 
 |indicate end of process|yes|function|
 |should the machine sense filled bottles|yes|function|
 |should the machine place cap|yes|function|
