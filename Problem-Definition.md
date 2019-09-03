@@ -13,7 +13,8 @@ In order to create a working model,it is very important to understand the needs/
 |No of bottles to be capped per minute|3 bottles|constraint|
 |cost of machine|< rs4000|constraint|
 
-### VERSION1.1: The size of the machine should be 1ft * 1ft * 1ft. the machine weight should be around 4-5 kg.size of the bottle should be less than 250mm,base diameter of cap is 56.5mm,weight and height of the machine are 17g and 154mm respectively.3 bottles should be capped per minute.The cost should not exceed 4000rs.
+### VERSION1.1:
+ The size of the machine should be 1ft * 1ft * 1ft. the machine weight should be around 4-5 kg.size of the bottle should be less than 250mm,base diameter of cap is 56.5mm,weight and height of the machine are 17g and 154mm respectively.3 bottles should be capped per minute.The cost should not exceed 4000rs.
 
 |question|answer|question type|
 |--|--|--|
@@ -23,7 +24,8 @@ In order to create a working model,it is very important to understand the needs/
 |easy to use|yes|objective| 
 |the machine should be clean|yes|objective|
 
-### version 1.2 : The machine should be protable, the machine should be semi automatic, easy to use the machine , the machine should be clean and safe to use
+### version 1.2 :
+ The machine should be protable, the machine should be semi automatic, easy to use the machine , the machine should be clean and safe to use
 
 |question|answer|question type|
 |--|--|--|
