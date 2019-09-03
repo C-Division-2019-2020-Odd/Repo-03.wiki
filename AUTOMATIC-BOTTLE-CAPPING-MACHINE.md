@@ -30,7 +30,7 @@ https://youtu.be/JdXzMI1PXcs
 
 ### IMAGE
 
-![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/cap-placing-capping-chute.jpg?raw=true)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/cap-placing-capping-chute.jpg?raw=true)[4]
 
 ### CODE FOR BOTTLE CAPPING MACHINE
 
@@ -400,7 +400,7 @@ void loop()
 
 
 }}
-[4]
+[3]
 
 ### REFERENCES:
 1.Nevon Projects link: http://nevonprojects.com
@@ -411,4 +411,3 @@ void loop()
 
 4.Link to Image: https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.fillingmachinesindia.com%2Fcap-placing-capping-chute.jpg&imgrefurl=http%3A%2F%2Fwww.fillingmachinesindia.com%2Fcapping-machine-automatic.html&docid=LEYfm7Y1CMiMIM&tbnid=8w5GfJTQV7l3GM%3A&vet=12ahUKEwiSt8u23aDkAhXK7HMBHfe5CF04ZBAzKEAwQHoECAEQYw..i&w=300&h=225&bih=657&biw=1366&q=bottle%20capping%20machine%20&ved=2ahUKEwiSt8u23aDkAhXK7HMBHfe5CF04ZBAzKEAwQHoECAEQYw&iact=mrc&uact=8
 
-5.Link to Block Diagram:https://nevonprojects.com/wp-content/uploads/2018/08/Automatic-Bottle-Filling-Capping-Machine-Using-PLC.jpg
