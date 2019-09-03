@@ -9,9 +9,10 @@ In order to create a working model,it is very important to understand the needs/
 |Size of the machine|1ft * 1ft * 1ft|Constraint|
 |machine weight|4-5kg|constraint|
 |Size of the bottle|250ml pet bottles|constraint|
-|base diameter| 56.5mm |constraint|
+|base diameter of bottle| 56.5mm |constraint|
 |weight of the cap|17g|constraint|
-|height of the cap|154mm|constraint|
+|height of the bottle|154mm|constraint|
+|diameter of bottle cap|24mm|constraint|
 |No of bottles to be capped per minute|3 bottles|constraint|
 |cost of machine|< rs4000|constraint|
 
