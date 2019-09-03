@@ -2,6 +2,8 @@
 In order to create a working model,it is very important to understand the needs/requirements of client.This process of finding the needs of the client is called problem definition.Problem defintion is a method where the designer questions relevant question to the clients and the client answers them.In this way the needs of the client can be understood.
 
 ## Problem definition for automatic bottle capping machine
+*CONSTRAINTS*
+
 |QUESTIONS|ANSWERS|QUESTION TYPE|
 |--|--|--|
 |Size of the machine|1ft * 1ft * 1ft|Constraint|
@@ -16,6 +18,8 @@ In order to create a working model,it is very important to understand the needs/
 ### VERSION1.1:
  The size of the machine should be 1ft * 1ft * 1ft. the machine weight should be around 4-5 kg.size of the bottle should be less than 250mm,base diameter of cap is 56.5mm,weight and height of the machine are 17g and 154mm respectively.3 bottles should be capped per minute.The cost should not exceed 4000rs.
 
+*OBJECTIVES*
+
 |question|answer|question type|
 |--|--|--|
 |Portable/fixed|portable|objective|
@@ -26,6 +30,8 @@ In order to create a working model,it is very important to understand the needs/
 
 ### version 1.2 :
  The machine should be protable, the machine should be semi automatic, easy to use the machine , the machine should be clean and safe to use
+
+*FUNCTIONS*
 
 |question|answer|question type|
 |--|--|--|
