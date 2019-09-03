@@ -6,8 +6,6 @@ The terms semi-automatic and automatic can often mean different things to differ
 
 Automatic cappers can be manufactured in many different ways,with the type of closure being used the main factor in building the machine.From spindle cappers to chuck capping machines to bar top corkers and more,one major factor turns a bottle capper from semi-automatic to automatic-the cap delivery system.The key to capping bottles without continuous human assistance is making the caps or closures available to the bottles as they enter the capping area. Of course,power conveyors to move the containers and the tightening or closing device also play a factor, but without delivering caps to the containers absent human assistance no capping machine could truly be automatic. [2]
 
-## BLOCK DIAGRAM
-![](https://nevonprojects.com/wp-content/uploads/2018/08/Automatic-Bottle-Filling-Capping-Machine-Using-PLC.jpg)[3]
 
 
 
