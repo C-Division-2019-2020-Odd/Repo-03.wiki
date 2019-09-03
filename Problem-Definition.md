@@ -4,14 +4,16 @@ In order to create a working model,it is very important to understand the needs/
 ## Problem definition for automatic bottle capping machine
 |QUESTIONS|ANSWERS|QUESTION TYPE|
 |--|--|--|
-|Size of the machine|1ft*1ft*1ft|Constraint|
-|Size of the bottle|500ml pet bottles|constraint|
-|Size of the cap| 26mm |constraint|
+|Size of the machine|1ft * 1ft * 1ft|Constraint|
+|Size of the bottle|250ml pet bottles|constraint|
+|base diameter| 56.5mm |constraint|
+|weight of the cap|17g|constraint|
+|height of the cap|154mm|constraint|
 |No of bottles to be capped per minute|3 bottles|constraint|
 |cost of machine|< rs4000|constraint|
 |Portable/fixed|portable|objective|
 |Automatic/semi-automatic|semi-automatic|objective|
-|indicate end of process|yes|objective|
+|indicate end of process|yes|function|
 |should the machine sense filled bottles|yes|function|
 |should the machine place cap|yes|function|
 
