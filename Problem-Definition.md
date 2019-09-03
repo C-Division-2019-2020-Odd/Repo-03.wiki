@@ -31,6 +31,9 @@ In order to create a working model,it is very important to understand the needs/
 |should the machine sense filled bottles|yes|function|
 |should the machine place cap|yes|function|
 
+### VERSION1.3:
+The size of the machine should be 1ft * 1ft * 1ft. the machine weight should be around 4-5 kg.size of the bottle should be less than 250mm,base diameter of cap is 56.5mm,weight and height of the machine are 17g and 154mm respectively.3 bottles should be capped per minute.The cost should not exceed 4000rs.The machine should be protable, the machine should be semi automatic, easy to use the machine , the machine should be clean and safe to use.the machine should sense filled bottles,place cap and also indicate the end of the process.
+
 ### Pair wise comparison chart
 
 |Serial|Portable|Automatic|end process|
