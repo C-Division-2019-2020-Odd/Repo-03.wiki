@@ -9,6 +9,9 @@ Automatic cappers can be manufactured in many different ways,with the type of cl
 
 
 
+
+
+
 |PARTS USED|
 |--|
 |Piston|
