@@ -23,7 +23,7 @@ In order to create a working model,it is very important to understand the needs/
 |easy to use|yes|objective| 
 |the machine should be clean|yes|objective|
 
-### version 1.2 : objectives the machine should be protable, the machine should be semi automatic, easy to use the machine , the machine should be clean and safe to use
+### version 1.2 : The machine should be protable, the machine should be semi automatic, easy to use the machine , the machine should be clean and safe to use
 
 |question|answer|question type|
 |--|--|--|
