@@ -16,6 +16,7 @@ In order to create a working model,it is very important to understand the needs/
 |Automatic/semi-automatic|semi-automatic|objective|
 |type of body||objective|
 |easy to use|yes|objective| 
+|the machine should be clean|yes|objective|
 |indicate end of process|yes|function|
 |should the machine sense filled bottles|yes|function|
 |should the machine place cap|yes|function|
