@@ -24,7 +24,6 @@ In order to create a working model,it is very important to understand the needs/
 |--|--|--|
 |Portable/fixed|portable|objective|
 |Automatic/semi-automatic|semi-automatic|objective|
-|type of body||objective|
 |easy to use|yes|objective| 
 |the machine should be clean|yes|objective|
 
@@ -46,9 +45,9 @@ The size of the machine should be 1ft * 1ft * 1ft. the machine weight should be 
 
 |Serial|Portable|Automatic|end process|
 |--|--|--|--|
-|portable|***|0|1|
-|Automatic|1|***|0
-|end process|0|1|***|
+|portable|***|1|1|
+|Automatic|1|***|0|
+|end process|0|0|***|
 
 
 
