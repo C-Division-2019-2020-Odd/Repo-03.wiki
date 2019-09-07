@@ -23,8 +23,10 @@ DATA;
 |  |   |
 |   |    |
 
-###FUNCTIONS
-|SL.NO|FUNCTION|
-|---|---|
-
-|1|It stores cap|
+### FUNCTIONS
+|SL.NO| FUNCTION|
+|---|----|
+|1|It stores the cap|
+|2|it rotates the bottle in rotator|
+|3|it caps the bottle mouth|
+|4|the machine tighten the cap|
