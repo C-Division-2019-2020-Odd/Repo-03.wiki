@@ -7,6 +7,7 @@ It is a hypothetical box which shows the input data,matrials and energy into the
 the output comprises of data and material in a different form.
 
 
+
 https://www.lucidchart.com/invitations/accept/d0cbbe48-7948-4690-a0ef-57a658d7c477
 
 ## functional decomposition
