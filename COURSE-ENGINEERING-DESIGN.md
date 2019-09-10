@@ -1,6 +1,6 @@
-### Engineering design;
+###  Engineering design;
 
-###INPUT;
+### INPUT;
 Input are of three forms:
 ENERGY;
 MATERIAL;
