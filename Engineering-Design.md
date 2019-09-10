@@ -5,7 +5,9 @@ it is a process where the designer plans to construct a requied model.Some of th
 ## Blackbox
 It is a hypothetical box which shows the input data,matrials and energy into the box(machine) and the output is displayed.
 the output comprises of data and material in a different form.
-for example:
+
+
+https://www.lucidchart.com/invitations/accept/d0cbbe48-7948-4690-a0ef-57a658d7c477
 
 ## functional decomposition
 in this method, the functions of the machine is noted i.e,decomposed
@@ -13,7 +15,7 @@ for example:
 
 ## glass box 
 It is a box similar to blackbox,but the difference being that glass box shows the function that is performed in the machine which is masked in blackbox.
-for example:
+
 
 https://www.lucidchart.com/invitations/accept/f41930aa-a480-42fc-b233-3eac7ab230f2
 
