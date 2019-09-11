@@ -40,19 +40,7 @@ It is a box similar to blackbox,but the difference being that glass box shows th
 
 
 
-### BLACKBOX
 
-### FUNCTIONAL DECOMPOSITION
-
-### FUNCTIONAL TREE
-
-### USER-MACHINE INTERACTION
-
-### GLASS BOX
-
-### MORPHOLOGICAL CHART
-
-### 4 DIFFERENT CONCEPTS
 
 ### OUTPUTS
 |SL.NO| OUTPUT|
