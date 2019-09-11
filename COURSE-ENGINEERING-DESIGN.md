@@ -24,9 +24,9 @@ it is a process where the designer plans to construct a requied model.Some of th
 It is a hypothetical box which shows the input data,matrials and energy into the box(machine) and the output is displayed.
 the output comprises of data and material in a different form.
 
+![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/BLACK%20BOX.png)
 
 
-https://www.lucidchart.com/invitations/accept/d0cbbe48-7948-4690-a0ef-57a658d7c477
 
 ## functional decomposition
 in this method, the functions of the machine is noted i.e,decomposed
