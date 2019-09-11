@@ -15,6 +15,45 @@ DATA;
 | 5 |       |
 | 6|      |
 
+
+# Engineering design
+it is a process where the designer plans to construct a requied model.Some of the techniques used to plan are blackbox,functional decomposition,functional tree,interaction between user and the machine,glass box,morphological chart and many more.
+
+ Let's what these terms mean.
+## Blackbox
+It is a hypothetical box which shows the input data,matrials and energy into the box(machine) and the output is displayed.
+the output comprises of data and material in a different form.
+
+
+
+https://www.lucidchart.com/invitations/accept/d0cbbe48-7948-4690-a0ef-57a658d7c477
+
+## functional decomposition
+in this method, the functions of the machine is noted i.e,decomposed
+for example:
+
+## glass box 
+It is a box similar to blackbox,but the difference being that glass box shows the function that is performed in the machine which is masked in blackbox.
+
+
+https://www.lucidchart.com/invitations/accept/f41930aa-a480-42fc-b233-3eac7ab230f2
+
+
+
+### BLACKBOX
+
+### FUNCTIONAL DECOMPOSITION
+
+### FUNCTIONAL TREE
+
+### USER-MACHINE INTERACTION
+
+### GLASS BOX
+
+### MORPHOLOGICAL CHART
+
+### 4 DIFFERENT CONCEPTS
+
 ### OUTPUTS
 |SL.NO| OUTPUT|
 |---|----|
