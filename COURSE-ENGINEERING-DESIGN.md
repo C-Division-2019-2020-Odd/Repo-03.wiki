@@ -42,7 +42,6 @@ It is the interaction between the user and the machine.
 |***|9.The chucks rotate the bottle caps,placed on the bottles|
 |***|10.The machine indicates the end of the process through a buzzer|
 
-![](https://www.researchgate.net/profile/Tolga_Kurtoglu/publication/37256593/figure/fig20/AS:669436159746063@1536617426706/Sample-sketches-created-by-the-participants-for-the-bottle-capping-design.jpg)
 
 
 ## Morphological chart
