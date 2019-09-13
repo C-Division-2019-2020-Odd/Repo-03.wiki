@@ -46,10 +46,16 @@ It is the interaction between the user and the machine.
 
 
 ## Morphological chart
-|COMPONENTS|Dia1|Dia2|
-|---|---|
-|
-## functional decomposition
+|COMPONENTS|Dia1|Dia2|Dia3|
+|---|---|---|---|
+|bottle chucks|![](http://www.labellerchange.parts/img/bottle-capping-chucks.jpg)|
+|bottle plates|![](http://www.labellerchange.parts/img/bottle-pads-bottle-plates.jpg)|
+|conveyer belts|![](https://4.imimg.com/data4/KU/LY/MY-1050649/wavy-top-belt-250x250.jpg)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsIo-fuxZLOCGlgYiQkR0xQmtzzzWDpqA8YfSx4CLsfUx9nqwr)|
+|Autonics|![](https://tiimg.tistatic.com/fp/3/001/571/autonics-encoder-511.jpg)|![](https://sc01.alicdn.com/kf/HTB1PMYXKVXXXXbuXVXXq6xXFXXXw/AUTONICS-PID-temperature-controller-TK4S.jpg_350x350.jpg)|![](https://sc02.alicdn.com/kf/HTB1PYjgt2iSBuNkSnhJq6zDcpXaF/autonics-proximity-sensor-temperature-controller.jpg_350x350.jpg)|
+|Rotating cylinder|![](https://3.imimg.com/data3/AL/XB/MY-17069877/rotating-cylinder-250x250.jpg)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTREq6Bvyqhz4-pQDTrMmKpAhJq1bmXWvk1DlWMRDvJ-mYLsD2m)|![](https://5.imimg.com/data5/FM/PX/MY-1104900/rotating-cylinder-250x250.jpg)|
+
+
+0# functional decomposition
 in this method, the functions of the machine is noted i.e,decomposed
 for example:
 
