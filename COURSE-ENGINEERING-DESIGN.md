@@ -8,12 +8,14 @@ DATA;
 
 |SL.NO|INPUTS|
 |---|---|
-|1|Programing|
+|1|sensors|
 |2|Bottle|
 |3|Bottle cap|
-|4  |      |
-| 5 |       |
-| 6|      |
+|4  | servo |
+| 5 |  motors     |
+| 6|  relay module    |
+|7|rotating blades|
+|8|other electrical components|
 
 
 # Engineering design
@@ -27,7 +29,26 @@ the output comprises of data and material in a different form.
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/BLACK%20BOX.png)
 
 
+## User machine interaction
+It is the interaction between the user and the machine.
 
+|USER ACTIONS|MACHINE ACTIONS|
+|---|---|
+|1.User places uncapped bottles in rotating blades|2.The machine stores the bottles|
+|3.Bottle caps are also placed by the user in an inclined plane|4.The machine stores the bottle caps|
+|5.User starts the machine by supplying electrical energy through power|6..The machine senses the bottle placed|
+|***|7.The valve which holds the bottle caps ,releases one by one |
+|***|8.Caps are properly placed on the bottle by the machine|
+|***|9.The chucks rotate the bottle caps,placed on the bottles|
+|***|10.The machine indicates the end of the process through a buzzer|
+
+![](https://www.researchgate.net/profile/Tolga_Kurtoglu/publication/37256593/figure/fig20/AS:669436159746063@1536617426706/Sample-sketches-created-by-the-participants-for-the-bottle-capping-design.jpg)
+
+
+## Morphological chart
+|COMPONENTS|Dia1|Dia2|
+|---|---|
+|
 ## functional decomposition
 in this method, the functions of the machine is noted i.e,decomposed
 for example:
