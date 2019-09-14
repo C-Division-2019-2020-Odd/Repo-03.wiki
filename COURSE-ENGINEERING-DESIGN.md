@@ -17,6 +17,22 @@ DATA;
 |7|rotating blades|
 |8|other electrical components|
 
+### OUTPUTS
+|SL.NO| OUTPUT|
+|---|----|
+|1|Caped bottle|
+|2|sense the   end process|
+|  |   |
+|   |    |
+
+### FUNCTIONS
+|SL.NO| FUNCTION|
+|---|----|
+|1|It stores the cap|
+|2|it rotates the bottle in rotator|
+|3|it caps the bottle mouth|
+|4|the machine tighten the cap|
+
 
 # Engineering design
 it is a process where the designer plans to construct a requied model.Some of the techniques used to plan are blackbox,functional decomposition,functional tree,interaction between user and the machine,glass box,morphological chart and many more.
@@ -68,18 +84,5 @@ It is a box similar to blackbox,but the difference being that glass box shows th
 
 
 
-### OUTPUTS
-|SL.NO| OUTPUT|
-|---|----|
-|1|Caped bottle|
-|2|sense the   end process|
-|  |   |
-|   |    |
 
-### FUNCTIONS
-|SL.NO| FUNCTION|
-|---|----|
-|1|It stores the cap|
-|2|it rotates the bottle in rotator|
-|3|it caps the bottle mouth|
-|4|the machine tighten the cap|
+
