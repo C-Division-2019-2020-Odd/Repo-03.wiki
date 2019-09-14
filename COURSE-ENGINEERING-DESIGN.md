@@ -58,6 +58,10 @@ It is the interaction between the user and the machine.
 |***|9.The chucks rotate the bottle caps,placed on the bottles|
 |***|10.The machine indicates the end of the process through a buzzer|
 
+## FUNCTIONAL TREE
+
+ ![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/Functional%20tree.png)
+
 
 
 ## Morphological chart
