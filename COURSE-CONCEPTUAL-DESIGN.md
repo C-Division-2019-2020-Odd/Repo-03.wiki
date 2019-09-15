@@ -45,8 +45,9 @@ DATA;
 
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/BLACK%20BOX.png)
-## Functional tree
 
+## Functional tree
+![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/functional.png)
 
 
 ## User machine interaction
