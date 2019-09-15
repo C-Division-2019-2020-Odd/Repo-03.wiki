@@ -71,14 +71,14 @@ DATA;
 ## FUNCTIONAL TREE
 
 
-
-
 ## MORPHOLOGICAL CHART
 |Functions|Means1|Means2|Means3|
 |---|---|---|---|
 |Sensors|![](https://robokits.co.in/bmz_cache/4/4eb2ab8a48e045c8b91596e7e4b6dbea.image.350x262.jpg)|![](https://i.ebayimg.com/images/g/7d8AAOSw5xFayvm-/s-l300.jpg)|![](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)|
 |Bottle movement|![](https://www.ultimationinc.com/wp-content/uploads/2017/06/20170427_130002-e1498830794757.jpg)|![](https://www.cphi-online.com/46/product/102/73/17/p1027317img_XL.jpg)||
 |End process indication|![](https://cdn.shopify.com/s/files/1/2640/3158/products/Squishy-Circuits_Piezzo-Buzzer.jpg?v=1525723149)|![](https://cdn-learn.adafruit.com/assets/assets/000/002/167/medium800/learn_arduino_led_labelled.jpg?1396780101)|![](http://www.learningaboutelectronics.com/images/Arduino-microphone.png)|
+|For rotation|![](https://cdn3.volusion.com/nwyje.cbqse/v/vspfiles/photos/MOT-ME1602-2.jpg)|![](https://robu.in/wp-content/uploads/magictoolbox_cache/cf3e6ec01aac7cb79461bcfe9d0d075e/5/6/5673/thumb450x450/719393483/robu-2.jpg)|![](https://image.made-in-china.com/43f34j00lZHtOdUICGzF/Taiwan-Series-DC-Motor-RS-775SW2-.webp)|
+|Bottle holder|![](https://pim-resources.coleparmer.com/item/xl/burkle-5354-4100-bottle-holder-pp-pa-up-to-88-mm-bottles-0604205.jpg)|![](https://www.researchgate.net/profile/Jianglong_Guo/publication/324815767/figure/fig8/AS:620202844753921@1524879289754/Grasping-of-a-bottle-of-water-using-the-SFLM-gripper.png)|![](https://i.ytimg.com/vi/wxfKaD-1wCM/maxresdefault.jpg)|
 
 
 
