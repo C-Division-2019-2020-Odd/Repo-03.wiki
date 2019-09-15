@@ -40,14 +40,14 @@ DATA;
 
 
 
- Let's what these terms mean.
+ ## black box
+
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/BLACK%20BOX%20NEW.png)
 
 
-## Blackbox
 
 
-![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/BLACK%20BOX.png)
+
 
 
 
