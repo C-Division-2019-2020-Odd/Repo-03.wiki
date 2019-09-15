@@ -41,10 +41,15 @@ DATA;
 
 
  Let's what these terms mean.
+![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/BLACK%20BOX%20NEW.png)
+
+
 ## Blackbox
 
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/BLACK%20BOX.png)
+
+
 
 ## Functional tree
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/functional.png)
