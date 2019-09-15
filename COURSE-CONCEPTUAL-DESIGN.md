@@ -73,11 +73,11 @@ DATA;
 
 
 
-
-
-
-
-
+## MORPHOLOGICAL CHART
+|Functions|Means1|Means2|Means3|
+|---|---|---|---|
+|Sensors|![](https://robokits.co.in/bmz_cache/4/4eb2ab8a48e045c8b91596e7e4b6dbea.image.350x262.jpg)|![](https://i.ebayimg.com/images/g/7d8AAOSw5xFayvm-/s-l300.jpg)|![](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)|
+|Bottle movement|![](https://www.ultimationinc.com/wp-content/uploads/2017/06/20170427_130002-e1498830794757.jpg)|![](https://www.cphi-online.com/46/product/102/73/17/p1027317img_XL.jpg)||
 
 
 
