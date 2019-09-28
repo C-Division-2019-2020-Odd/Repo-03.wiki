@@ -33,18 +33,18 @@ Best design selected is** design 3**
 ## **Justification**
 |Design idea no|objectives|score given|justification|
 |--|--|--|--|
-|1|safety||
-|  |Ease to use||
-|  |portability||
-|  |cost||
-|2|Safety|
-| |Ease to use ||
-||portability||
-||Cost||
-|3|safety||
-||Ease to use||
-||portability||
-||Cost||
+|1|safety|9|
+|  |Ease to use|8|
+|  |portability|-14|
+|  |cost|-6|
+|2|Safety|9|
+| |Ease to use |-16|
+||portability|7|
+||Cost|6|
+|3|safety|18|
+||Ease to use|-8|
+||portability|7|
+||Cost|-6|
 |4|safety||
 ||Ease to use ||
 ||portability|||
