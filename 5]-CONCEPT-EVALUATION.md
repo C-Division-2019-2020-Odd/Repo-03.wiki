@@ -18,17 +18,17 @@
 ## **`PUGH Chart`**
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |--|--|--|--|--|
-|Safety|   |   |    |  |
-|Ease to use|  |     |  |  |
-|Portability|  |  |  |  |
-|cost|  |  |  |  |
-|+ score|
-|- score|
-| Total |
+|Safety|  + | +  |  + + | Datum |
+|Ease to use| + |--     |-  |Datum  |
+|Portability| -- | +| + | Datum |
+|cost| - |  +| - | Datum |
+|+ score|17|22|25|0|
+|- score|20|16|14|0|
+| Total |-3|6|11|0|
 
 
 
-Best design selected is design 
+Best design selected is** design 3**
 
 ## **Justification**
 |Design idea no|objectives|score given|justification|
