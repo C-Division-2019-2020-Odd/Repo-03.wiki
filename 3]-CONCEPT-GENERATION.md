@@ -79,7 +79,7 @@ DATA;
 |End process indication|![](https://cdn.shopify.com/s/files/1/2640/3158/products/Squishy-Circuits_Piezzo-Buzzer.jpg?v=1525723149)|![](https://cdn-learn.adafruit.com/assets/assets/000/002/167/medium800/learn_arduino_led_labelled.jpg?1396780101)|![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/2.jpg)|
 |For rotation|![](https://cdn3.volusion.com/nwyje.cbqse/v/vspfiles/photos/MOT-ME1602-2.jpg)|![](https://robu.in/wp-content/uploads/magictoolbox_cache/cf3e6ec01aac7cb79461bcfe9d0d075e/5/6/5673/thumb450x450/719393483/robu-2.jpg)|![](https://image.made-in-china.com/43f34j00lZHtOdUICGzF/Taiwan-Series-DC-Motor-RS-775SW2-.webp)|
 |Bottle holder|![](https://pim-resources.coleparmer.com/item/xl/burkle-5354-4100-bottle-holder-pp-pa-up-to-88-mm-bottles-0604205.jpg)|![](https://www.researchgate.net/profile/Jianglong_Guo/publication/324815767/figure/fig8/AS:620202844753921@1524879289754/Grasping-of-a-bottle-of-water-using-the-SFLM-gripper.png)|![](https://i.ytimg.com/vi/wxfKaD-1wCM/maxresdefault.jpg)|
-|placing cap|![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/3.jfif)|
+|placing cap|![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/3.jfif)|![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/4.jpg)|
 
 
 
