@@ -30,23 +30,24 @@
 
 Best design selected is** design 3**
 
+
 ## **Justification**
 |Design idea no|objectives|score given|justification|
 |--|--|--|--|
-|1|safety|9|
-|  |Ease to use|8|
-|  |portability|-14|
-|  |cost|-6|
-|2|Safety|9|
-| |Ease to use |-16|
-||portability|7|
-||Cost|6|
-|3|safety|18|
-||Ease to use|-8|
-||portability|7|
-||Cost|-6|
-|4|safety||
-||Ease to use ||
-||portability|||
-||cost|||
+|1|safety|9|the bottle is safe because capping and tighting is done in rotator|
+|  |Ease to use|8|once bottle is kept capping is done automatically| 
+|  |portability|-14|there is rotator and  so not portable|
+|  |cost|-6|components costs more|
+|2|Safety|9|there is safety for bottle|
+| |Ease to use |-16|bcoz the bottle may fall|
+||portability|7|it is 
+||Cost|6|the components wont cost more|
+|3|safety|18|there is holder for bottle and the bottle is safe|
+||Ease to use|-8|cap tighting process is different|
+||portability|7|the mechanism  involved is simple |
+||Cost|-6|the components used are wont costs more|
+|4|safety|Datum|
+||Ease to use |Datum|
+||portability|Datum||
+||cost|Datum||
  
