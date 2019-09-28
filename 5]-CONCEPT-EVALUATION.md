@@ -30,6 +30,7 @@
 
 Best design selected is** design 3**
 
+![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/DD3.jpeg)
 
 ## **Justification**
 |Design idea no|objectives|score given|justification|
