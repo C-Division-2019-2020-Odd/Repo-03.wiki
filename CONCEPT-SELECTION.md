@@ -4,5 +4,39 @@
  
 * Safety
 * Ease to use
-* Potability
+* Portability
 * Cost
+
+## **Weightage for prioritised objectives**
+|Sl.no|Objectives |weightage|
+|--|--|--|
+|1|Safety|9|
+|2|Ease to use|8|
+|3|Portability|7|
+|4|Cost|6|
+
+## **`PUGH Chart`**
+|Objectives|Design 1|Design 2|Design 3|Design 4|
+|--|--|--|--|--|
+|Safety|   |   |    |  |
+|Ease to use|  |     |  |  |
+|Portability|  |  |  |  |
+|cost|  |  |  |  |
+|+ score|
+|- score|
+| Total |
+
+
+
+Best design selected is design 
+
+## **Justification**
+|Design idea no|objectives|score given|justification|
+|--|--|--|--|
+|1|safety|9|
+|  |Ease to use|8|
+|  |portability|7|
+|  |cost|6|
+
+
+ 
