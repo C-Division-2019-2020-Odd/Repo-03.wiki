@@ -89,9 +89,7 @@ DATA;
 It is a box similar to blackbox,but the difference being that glass box shows the function that is performed in the machine which is masked in blackbox.
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/GLASS%20BOX.png)
 
-
-
-
+## DESIGN 1
 
 
 
