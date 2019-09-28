@@ -91,7 +91,9 @@ It is a box similar to blackbox,but the difference being that glass box shows th
 
 ## DESIGN 1
 
+![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/design%201.jpeg)
 
+## DESIGN 2
 
 
 
