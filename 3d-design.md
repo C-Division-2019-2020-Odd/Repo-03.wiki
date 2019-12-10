@@ -2,7 +2,8 @@
 ## 3Dmodel
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(3).png)
 
-## bill of materials
+chuck
+![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(4).png)
 
 
 flowchart
