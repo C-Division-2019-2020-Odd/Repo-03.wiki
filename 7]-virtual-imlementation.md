@@ -12,6 +12,9 @@ base
 conveyor belt
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(8).png)
 
+dc motor
+![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/Screenshot%20(11).png)
+
 
 flowchart
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/flowchart%20bottle%20capping.jfif)
