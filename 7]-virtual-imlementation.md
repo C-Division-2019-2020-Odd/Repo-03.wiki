@@ -1,6 +1,7 @@
 
-## bottle caing machine 3d model
-![](https://github.com/C-Division-2019-2020-Odd/Repo-03/blob/master/zi%20foldergh.zip)
+## bottle capping machine 3d model
+
+
 
 
 ## flowchart
